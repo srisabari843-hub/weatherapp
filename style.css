@@ -7,7 +7,7 @@
     box-sizing:border-box;
 }
 body{
-    background-color:black;
+    background-color:#1a1a2e;
 }
 
 .card{
@@ -19,6 +19,7 @@ body{
     text-align:center;
     padding:40px 35px;
     border-radius:20px;  
+    transition:background 0.5s ease;
 }
 
 .search{
@@ -26,7 +27,7 @@ body{
     display:flex;
     justify-content:space-between;
     align-items:center;
-
+ 
 
 }
 .search input{
@@ -57,6 +58,40 @@ display:None;
 
 .search button img{
     width:25px;
+}
+
+.weather-icon{
+    width:170px;
+    margin-top:30px;
+}
+
+.weather h1{
+    font-size:80px;
+    font-weight:500;
+}
+
+.feels-like{
+    font-size:16px;
+    margin-top:-10px;
+    opacity:0.85;
+}
+
+#unit-toggle{
+    margin-top:12px;
+    border:2px solid #fff;
+    outline:0;
+    cursor:pointer;
+    background:transparent;
+    color: #fff;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:14px;
+    font-family:'Poppins',sans-serif;
+    transition:background 0.3s;
+}
+
+#unit-toggle:hover{
+    background:rgba(255,255,255,0.2);
 }
 
 .details{
