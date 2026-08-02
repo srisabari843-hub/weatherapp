@@ -8,6 +8,7 @@ let currentTempC=0;
 let currentFeelsC=0;
 let isCelsius=true;
 
+
 async function checkWeather(city){
     const response=await fetch(apiurl+city+`&appid=${apikey}`);
     if(response.status==404){
