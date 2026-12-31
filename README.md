@@ -1,68 +1,43 @@
-🌦️ Weather App
-    a simple weather application built with HTML,CSS,and JavaScript that Fetches real-time weather data from the OpenWeather API . Search for any city to view its cirrent weather conditions with a clean and responsive interface.
+# Weather App
 
+A simple weather application built using **HTML, CSS, and JavaScript** that fetches real-time weather data from the OpenWeatherMap API. Search for any city to view its current weather conditions with a clean and responive interface.
 
+## Features
 
-✨ Features
-  search weather by city name
-  current temperature
-  feels-like temperature
-  humidity
-  wind speed
-  dynamic weather icons
-  background weather icons
-  background changes based on weather 
-  toggle between celsius and fahrenheit
-  invalid city error handling
+- Search weather by city name
+- Current temperature
+- Feels-like temperature
+- Humidity
+- Wind speed
+- Dynamic weathere icon
+- Background weather icons
+- Background changes based on weather conditions
+- Toggle between Celsius and Fahrenhet
+- Invalid city erro handling
 
+##  Tech Stack
 
-TECH STACK
-  HTML5
-  CSS3
-  JavaScript
-  openWeatherMap API
+- HTML5
+- CSS3
+- JavaScript
+- OpenWeatherMap API
 
-  WHY I BUILT THIS
-    I built this project to improve my javascript skills by working with APIs,asynchronous programming using fetch() and async/await,DOM manipulation,event handling.
+## Why I Built This
 
-Getting Started
-  clone this repository
-  get a free API key in script.js
-  replace the api key in script.js
-  open index.html in your browser
+I built this project to improve my JavaScript skills by working with APIs, asynchronus programming using `fetch()` and `async/await`, DOM manipulation, and event handling.
 
-Project Structure
-  WeatherApp2
-     Images
-     index.html
-     style.css
-     script.js
-     readme.md
+## Getting Started
 
+1. Clone this repository.
+2. Get a fre API Key from OpenWeatherMap.
+3. Replace the API key in `script.js`.
+4. Open `index.html` in Your browser.
 
-SCREENSHOTS OF OUTPUT PAGE
-Home Screen
-  ![Home Screen](Images/home.png)
-Weather Search Result
-   ![Weather Result](Images/weather.png)
-Temperature in Celsius
-   ![Celsius](Images/celsius.png)
+## Project Structure
 
-Temperature in Faherinhit
-   ![Celsius](Images/fahrenheit.png)
-
-Invalid city name
-  ![Invalid City](Images/error.png)
-
-
-Future Improvements
- 5 day weather forecast
- Current location weather
- sunrise and sunset information
- pressure and visibility
- dark/light mode
- save favorite cities
-
-
-Acknowledgements
-  openweathermap API for provifing real-time weather data.
+WeatherApp2/
+   Images/
+   index.html
+   style.css
+   script.js
+   README.md
