@@ -3,7 +3,6 @@
 A simple weather application built using **HTML, CSS, and JavaScript** that fetches real-time weather data from the OpenWeatherMap API. Search for any city to view its current weather conditions with a clean and responive interface.
 
 ## Features
-
 - Search weather by city name
 - Current temperature
 - Feels-like temperature
@@ -15,6 +14,9 @@ A simple weather application built using **HTML, CSS, and JavaScript** that fetc
 - Toggle between Celsius and Fahrenhet
 - Invalid city erro handling
 
+## Note:
+ - Weather results are displayed only after you enter a city name and click the search button.
+ - 
 ##  Tech Stack
 
 - HTML5
